@@ -1,0 +1,42 @@
+body{
+background-color:black;
+color:white;
+}
+
+.banner{
+background-image:url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba");
+background-size:cover;
+background-position:center;
+height:450px;
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+text-align:center;
+}
+
+.banner-text{
+background:rgba(0,0,0,0.6);
+padding:30px;
+border-radius:10px;
+}
+
+.banner-text h1{
+font-size:60px;
+font-weight:bold;
+}
+
+.banner-text p{
+font-size:26px;
+margin-top:10px;
+}
+
+.card img{
+height:400px;
+object-fit:cover;
+}
+
+/* แก้เฉพาะหน้าดูรายละเอียด */
+.modal-content{
+color:black;
+}
